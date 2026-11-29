@@ -1,1 +1,14 @@
+import random
+names = ["Meliodas", "Diane", "Ban", "King", "G\
+owther", "Merlin", "Escanor"]
+random.shuffle(names)
+output = ""
+for i in range(len(names)):
+     if i == 0:
+         output = f"{names[i]}"
+     elif i == 6:
+         output = f"{output} and {names[i]}."
+     else:
+         output = f"{output}, {names[i]}"
 
+print(output)
