@@ -1,6 +1,5 @@
 import random
-names = ["Meliodas", "Diane", "Ban", "King", "G\
-owther", "Merlin", "Escanor"]
+names = ["Meliodas", "Diane", "Ban", "King", "Gowther", "Merlin", "Escanor"]
 random.shuffle(names)
 output = ""
 for i in range(len(names)):
