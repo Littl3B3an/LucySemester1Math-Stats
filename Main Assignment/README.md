@@ -1,8 +1,11 @@
 # Coursework submission
 ## Assignment details
 Name - Lucy Martyr
+
 Student number - 36008964
+
 Module - Mathematical and Statistical Methods 
+
 This is me providing answers to the coursework
 ## Submission Files 
 
