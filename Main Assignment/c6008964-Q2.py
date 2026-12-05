@@ -8,4 +8,6 @@ import random
 
 x0= random.randint(-10,10)
 
-res_exp= exp.subs(x,x0)
+res_expr= expr.subs(x,x0)
+
+res_d_expr= d_expr.subs (x,x0)
