@@ -19,5 +19,5 @@ while y !=x and count > 0:
     if count > 0:
         y=int(input("Try again:"))
 
-if y==x
-print("You got it :)")
+if y==x:
+    print("You got it :)")
