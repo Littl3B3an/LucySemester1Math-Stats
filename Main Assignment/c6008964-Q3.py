@@ -6,7 +6,7 @@ def Guesses(count):
     if count ==0:
         print("You lost. The number was",x)
     else:
-        print("You have guesses left")
+        print("You have", count, "guesses left")
 while y !=x:
     if y>x:
         print("Too high")
