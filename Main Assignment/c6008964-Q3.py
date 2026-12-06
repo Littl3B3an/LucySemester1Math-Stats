@@ -1,5 +1,5 @@
 from random import *
-x = randint(0,100)
+x = randint(1,100)
 y = int(input("Pick a number from 1 to 100:"))
 count=5
 def Guesses(count):
