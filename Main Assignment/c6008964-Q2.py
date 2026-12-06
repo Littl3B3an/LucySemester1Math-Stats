@@ -20,6 +20,6 @@ res_expr= expr.subs(x,x0)
 
 res_d_expr= d_expr.subs (x,x0)
 
-x1 = x0 - ((expr/d_expr))
+x1 = x0 - ((res_expr/res_d_expr))
 
 print(x1)
