@@ -12,7 +12,7 @@ while y !=x and count > 0:
         print("Too high")
         y= int(input("Try again:"))
     Guesses(count-1)
-    if y<x:
+    elif y<x:
            print("Too low")
            y= int(input("Try again:"))
            Guesses(count-1)
