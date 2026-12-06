@@ -13,7 +13,7 @@ while need_input == True:
         else:
             need_input==False
             break
-    except:
+    except ValueError:
         print("Pick a number")
 
 res_expr= expr.subs(x,x0)
