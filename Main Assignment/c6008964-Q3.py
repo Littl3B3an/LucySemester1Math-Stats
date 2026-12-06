@@ -7,15 +7,17 @@ def Guesses(count):
         print("You lost. The number was",x)
     else:
         print("You have", count, "guesses left")
+        
 while y !=x and count > 0:
     if y>x:
         print("Too high")
-        y= int(input("Try again:"))
-    Guesses(count-1)
+        
     elif y<x:
            print("Too low")
-           y= int(input("Try again:"))
-           Guesses(count-1)
-    else:
-        break
+    count=count-1
+    Guesses(count)
+    if count > 0:
+        y=int(input("Try again:"))
+
+if y==x
 print("You got it :)")
