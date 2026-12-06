@@ -4,7 +4,7 @@ y = int(input("Pick a number from 1 to 100:"))
 count=5
 def Guesses(count):
     if count ==0:
-        print("You lost. The number was")
+        print("You lost. The number was",x)
     else:
         print("You have guesses left")
 while y !=x:
