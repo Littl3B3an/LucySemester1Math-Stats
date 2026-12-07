@@ -25,6 +25,7 @@ a1,a2,a3,a4,a5 = data[:,0]
 f = a1*cos(a2*x + a3) + a4*exp(-a5*x)
 
 1c)
+1c)
 d_f= diff(f,x)
 
 dd_f=diff(d_f,x)
