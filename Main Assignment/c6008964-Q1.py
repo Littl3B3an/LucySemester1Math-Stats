@@ -61,3 +61,16 @@ from sympy.abc import x
 A = data[:,1:6]
 
 print(np.linalg.matrix_power(A,4))
+
+ii)
+Code-
+import numpy as np
+data= np.loadtxt('input.csv',delimiter=',')
+from sympy import *
+from sympy.abc import x
+
+A = data[:,1:6]
+
+print(np.linalg.det(A))
+
+iii)
