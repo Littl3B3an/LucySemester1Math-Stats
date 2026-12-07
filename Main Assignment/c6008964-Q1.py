@@ -49,3 +49,15 @@ i_f= integrate(f,(x,2*10**1/2,np.pi))
 print(i_f)
 
 Answer - -1.94763214429085
+
+b)
+i)
+Code-
+import numpy as np
+data= np.loadtxt('input.csv',delimiter=',')
+from sympy import *
+from sympy.abc import x
+
+A = data[:,1:6]
+
+print(np.linalg.matrix_power(A,4))
