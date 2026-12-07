@@ -1,4 +1,11 @@
+1a)
 import numpy as np
 data= np.loadtxt('input.csv',delimiter=',')
 from sympy import *
 from sympy.abc import x
+
+a1,a2,a3,a4,a5 = data[:,0]
+
+f = a1*cos(a2 + a3) + a4*exp(-a5*x)
+
+print(f.subs(x,7))
