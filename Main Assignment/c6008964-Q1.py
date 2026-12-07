@@ -11,3 +11,5 @@ f = a1*cos(a2 + a3) + a4*exp(-a5*x)
 print(f.subs(x,7))
 
 answer = 1.13464874185290
+
+1b)
