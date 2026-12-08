@@ -10,11 +10,12 @@ def f(x,y):
     return 2*x**2*y
 
 xn= x0
+yn= y0
+
 for i in range(num_steps):
     xnext= xn + h
     xn =xnext
-    
-yn= y0 + h*f(x0,y0)
-
-yn=y0
-
+    print(xnext)
+    ynext= y0 + h*f(x0,y0)
+    yn=ynext
+    print(ynext)
