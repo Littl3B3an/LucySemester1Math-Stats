@@ -2,13 +2,13 @@
 i)
 Code-
 import numpy as np
-data= np.loadtxt('input.csv',delimiter=',')
+data= np.loadtxt('input.csv',delimiter=',') #This is to access and use the data in the csv file.
 from sympy import *
 from sympy.abc import x
 
-a1,a2,a3,a4,a5 = data[:,0]
+a1,a2,a3,a4,a5 = data[:,0] #This is to tell python what parts of the data I want to use
 
-f = a1*cos(a2*x + a3) + a4*exp(-a5*x)
+f = a1*cos(a2*x + a3) + a4*exp(-a5*x) 
 
 print(f.subs(x,7))
 
@@ -25,9 +25,9 @@ a1,a2,a3,a4,a5 = data[:,0]
 
 f = a1*cos(a2*x + a3) + a4*exp(-a5*x)
 
-d_f= diff(f,x)
+d_f= diff(f,x) #To differentiate the function
 
-dd_f=diff(d_f,x)
+dd_f=diff(d_f,x) #To differentiate the function again
 
 print(dd_f)
 
@@ -60,7 +60,7 @@ from sympy.abc import x
 
 A = data[:,1:6]
 
-print(np.linalg.matrix_power(A,4))
+print(np.linalg.matrix_power(A,4)) 
 
 ii)
 Code-
