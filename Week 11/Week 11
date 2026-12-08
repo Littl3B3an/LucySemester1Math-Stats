@@ -7,9 +7,14 @@ h=0.05
 num_steps = 20
 
 def f(x,y):
-    return 2*x**y
+    return 2*x**2*y
 
 xn= x0
-i in range(0,num_steps):
-    xnext= xn + 0.05
+for i in range(num_steps):
+    xnext= xn + h
     xn =xnext
+    
+yn= y0 + h*f(x0,y0)
+
+yn=y0
+
