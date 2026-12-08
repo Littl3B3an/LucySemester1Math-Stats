@@ -83,3 +83,53 @@ from sympy.abc import x
 A = data[:,1:6]
 
 print(np.linalg.inv(A))
+
+iv)
+Code-
+import numpy as np
+data= np.loadtxt('input.csv',delimiter=',')
+from sympy import *
+from sympy.abc import x
+
+A = data[:,1:6]
+
+a,v=np.linalg.eig(A)
+
+print(a)
+
+print(v)
+
+v)
+Code-
+import numpy as np
+data= np.loadtxt('input.csv',delimiter=',')
+from sympy import *
+from sympy.abc import x
+
+A = data[:,1:6]
+
+a,v=np.linalg.eig(A)
+
+print(a)
+
+print(v)
+
+v1 = v[:,0]
+
+v2 = v[:,1]
+
+v3= v[:,2]
+
+v4= v[:,3]
+
+v5= v[:,4]
+
+print(v1)
+
+print(v2)
+
+print(v3)
+
+print(v4)
+
+print(v5)
