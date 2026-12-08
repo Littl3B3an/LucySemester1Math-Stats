@@ -1,1 +1,15 @@
+from sympy import *
+from sympy.abc import x,y,h
 
+x0= 0
+y0= 1
+h=0.05
+num_steps = 20
+
+def f(x,y):
+    return 2*x**y
+
+xn= x0
+i in range(0,num_steps):
+    xnext= xn + 0.05
+    xn =xnext
