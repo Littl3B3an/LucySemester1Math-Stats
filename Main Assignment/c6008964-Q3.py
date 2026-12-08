@@ -1,5 +1,5 @@
 from random import *
-x = randint(1,100)
+x = randint(1,100) #This makes it so it picks a random number.
 y = int(input("Pick a number from 1 to 100:"))
 count=5
 def Guesses(count):
@@ -8,7 +8,7 @@ def Guesses(count):
     else:
         print("You have", count, "guesses left")
         
-while y !=x and count > 0:
+while y !=x and count > 0: #This is it doesn't continue on forever even if you are out of chances to guess.
     if y>x:
         print("Too high")
         
