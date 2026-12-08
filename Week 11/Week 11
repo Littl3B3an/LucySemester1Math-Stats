@@ -14,8 +14,9 @@ yn= y0
 
 for i in range(num_steps):
     xnext= xn + h
-    xn =xnext
-    print(xnext)
-    ynext= y0 + h*f(x0,y0)
+    ynext= yn + h*f(xn,yn)
+    
+    print(xnext, ynext)
+    
+    xn=xnext
     yn=ynext
-    print(ynext)
